@@ -1,0 +1,17 @@
+body {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.brand,
+.hero h1,
+.section h2,
+.download h2,
+.phone-screen h3,
+.feature-card h3,
+.feature-num,
+.steps h3,
+.help-card strong,
+.store-buttons strong,
+.footer-links strong {
+  font-family: Manrope, Inter, ui-sans-serif, system-ui, sans-serif;
+}
