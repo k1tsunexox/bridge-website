@@ -32,7 +32,7 @@ test("server-renders the BRIDGE foundation", async () => {
   assert.match(html, /<title>BRIDGE \| Clinical decision support for breast imaging<\/title>/i);
   assert.match(html, /<header/);
   assert.match(html, /<main[^>]*id="main-content"/);
-  assert.match(html, /<h1[^>]*>.*A clearer path.*mammogram.*review.*findings/s);
+  assert.match(html, /<h1[^>]*>.*Review mammograms.*clearer.*focused workflow/s);
   assert.match(html, /Request a clinical demo/);
   assert.match(html, /Illustrative interface only/);
   assert.match(html, /should not be used as the sole basis for diagnosis or treatment/);
@@ -55,5 +55,5 @@ test("removes temporary preview infrastructure", async () => {
 test("keeps unsupported diagnostic claims out of the primary page copy", async () => {
   const page = await readFile(new URL("../components/sections/hero.tsx", import.meta.url), "utf8");
   assert.doesNotMatch(page, /diagnoses breast cancer|replaces a radiologist|guaranteed accuracy/i);
-  assert.match(page, /clinicians review potential calcifications/i);
+  assert.match(page, /highlighted regions, structured assessment/i);
 });
