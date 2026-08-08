@@ -1,7 +1,8 @@
 export const navigationItems = [
   { label: "Overview", href: "#overview" },
-  { label: "Product preview", href: "#product-preview" },
-  { label: "Clinical use", href: "#clinical-use" },
+  { label: "Workflow", href: "#workflow" },
+  { label: "Workspace", href: "#product-preview" },
+  { label: "Safety", href: "#clinical-use" },
 ] as const;
 
 export const demoRequestHref =
